@@ -1,0 +1,13 @@
+node_modules
+*.log
+.nuxt
+.nitro
+.cache
+.output
+.env
+dist
+.DS_Store
+
+# Local JSON-file "database" used by the demo auth + startup APIs.
+# Keep secrets (password hashes, sessions) out of source control.
+server/data/
