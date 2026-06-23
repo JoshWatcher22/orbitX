@@ -2,13 +2,12 @@
  * POST /api/order
  * Receives a SpaceX share purchase order from /invest (and the deal modal),
  * crafts a human-readable message, and emails it to the OrbitX inbox via
- * Web3Forms. The buyer then sends payment (bank transfer or USDT) using the
- * details shown in the UI, quoting the returned reference.
+ * Web3Forms. The buyer then sends payment (USDT) using the details shown in
+ * the UI, quoting the returned reference.
  */
 import { buildMail } from '~~/server/utils/notify'
 
 const METHODS: Record<string, string> = {
-  bank: 'Bank transfer',
   usdt: 'USDT (crypto)'
 }
 

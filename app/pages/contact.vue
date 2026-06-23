@@ -6,7 +6,7 @@ const { deliver } = useWeb3Forms()
 const topics = [
   'General inquiry',
   'Buying SpaceX shares',
-  'Payment / bank transfer',
+  'Payment / USDT',
   'Large / syndicate order',
   'Press & media'
 ]

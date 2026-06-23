@@ -10,7 +10,7 @@ const tiers = [
     featured: false,
     perks: [
       'Buy SpaceX from $500',
-      'Bank transfer or USDT',
+      'Pay with USDT',
       'Holding confirmation by email',
       '2.5% brokerage fee'
     ]

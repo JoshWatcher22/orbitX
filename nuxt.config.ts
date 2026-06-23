@@ -34,7 +34,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'OrbitX is the simplest way to buy SpaceX stock. SpaceX went public in June 2026 — pick an amount, pay by bank transfer or USDT, and we secure the shares in your name as your broker.'
+            'OrbitX is the simplest way to buy SpaceX stock. SpaceX went public in June 2026 — pick an amount, pay with USDT, and we secure the shares in your name as your broker.'
         }
       ],
       link: [

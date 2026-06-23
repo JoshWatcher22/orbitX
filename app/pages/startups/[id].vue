@@ -21,17 +21,6 @@ const { deliver } = useWeb3Forms()
 // Payment options shown in the buy modal (mirror the /invest page).
 const payMethods = [
   {
-    id: 'bank',
-    label: 'Bank transfer',
-    details: [
-      ['Beneficiary', 'OrbitX Markets LLC'],
-      ['Bank', 'JPMorgan Chase, N.A.'],
-      ['Account number', '8051 2249 0117'],
-      ['Routing (ACH / wire)', '021000021'],
-      ['SWIFT / BIC', 'CHASUS33']
-    ]
-  },
-  {
     id: 'usdt',
     label: 'USDT (crypto)',
     details: [
@@ -88,7 +77,7 @@ const investNext = ref([])
 
 function openInvest() {
   investAmount.value = startup.value.minTicket
-  payMethod.value = ''
+  payMethod.value = 'usdt'
   investError.value = ''
   investStatus.value = 'idle'
   showInvest.value = true
@@ -807,7 +796,7 @@ const progress = computed(() => {
 /* buy modal: payment method picker */
 .paypick {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 10px;
 }
 .paypick__opt {

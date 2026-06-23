@@ -4,7 +4,7 @@ useHead({ title: 'OrbitX — Own a piece of SpaceX' })
 const paths = [
   {
     head: 'Buy SpaceX stock',
-    body: 'Invest any amount from $500. Pay by bank transfer or USDT.',
+    body: 'Invest any amount from $500. Pay securely with USDT.',
     to: '/invest'
   },
   {

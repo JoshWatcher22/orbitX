@@ -9,24 +9,9 @@ const { deliver } = useWeb3Forms()
 // Quick-pick ticket sizes (USD)
 const presets = [1000, 5000, 10000, 25000]
 
-// Payment options. Edit these details to your real bank / wallet before going
+// Payment option. Edit these details to your real wallet before going
 // live — they're shown to the buyer and repeated on the confirmation screen.
 const methods = [
-  {
-    id: 'bank',
-    label: 'Bank transfer',
-    blurb: 'Wire or ACH from your bank.',
-    icon: 'bank',
-    eta: 'Settles in 1–2 business days',
-    fee: 'No transfer fee',
-    details: [
-      ['Beneficiary', 'OrbitX Markets LLC'],
-      ['Bank', 'JPMorgan Chase, N.A.'],
-      ['Account number', '8051 2249 0117'],
-      ['Routing (ACH / wire)', '021000021'],
-      ['SWIFT / BIC', 'CHASUS33']
-    ]
-  },
   {
     id: 'usdt',
     label: 'USDT (Tether)',
@@ -60,7 +45,7 @@ const form = reactive({
   amount: 5000,
   name: '',
   email: '',
-  method: '',
+  method: 'usdt',
   note: ''
 })
 const errors = reactive({})
@@ -86,7 +71,7 @@ const stats = [
 ]
 const steps = [
   'Choose how much to invest — we convert it to SpaceX shares at the live market price.',
-  'Pick bank transfer or USDT and send payment using the details we show you.',
+  'Pay with USDT and send payment using the wallet details we show you.',
   'We buy the shares on your behalf and email your holding confirmation.'
 ]
 
@@ -131,7 +116,7 @@ function reset() {
   form.amount = 5000
   form.name = ''
   form.email = ''
-  form.method = ''
+  form.method = 'usdt'
   form.note = ''
   result.value = null
   status.value = 'idle'
@@ -146,7 +131,7 @@ function reset() {
         <h1>Buy SpaceX stock.</h1>
         <p>
           SpaceX went public in June 2026 at a $1.77T debut. OrbitX is your
-          broker — tell us how much to invest, pay by bank transfer or USDT,
+          broker — tell us how much to invest, pay by USDT,
           and we secure the stock in your name.
         </p>
       </div>
@@ -237,11 +222,7 @@ function reset() {
                   @click="form.method = m.id">
                   <span class="pay__radio"></span>
                   <span class="pay__icon" aria-hidden="true">
-                    <svg v-if="m.icon === 'bank'" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M3 21h18M4 10h16M5 10V7l7-4 7 4v3M6 21V10M18 21V10M10 21V10M14 21V10" />
-                    </svg>
-                    <svg v-else width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
                       stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <circle cx="12" cy="12" r="9" />
                       <path d="M12 7v10M9.5 9.5h3.2a1.8 1.8 0 0 1 0 3.6H9.5h3.4a1.8 1.8 0 0 1 0 3.6H9.5" />
@@ -549,7 +530,7 @@ function reset() {
 /* payment method */
 .pay {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 12px;
 }
 .pay__opt {

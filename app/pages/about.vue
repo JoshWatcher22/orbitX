@@ -19,13 +19,13 @@ const problemSolution = [
     tag: 'Our solution',
     title: 'OrbitX buys the shares on your behalf.',
     body:
-      'Pick an amount, pay by bank transfer or USDT, and we secure SpaceX stock on the open market — or source private names through our desk — and hold it in your name. No minimums in the millions.'
+      'Pick an amount, pay with USDT, and we secure SpaceX stock on the open market — or source private names through our desk — and hold it in your name. No minimums in the millions.'
   }
 ]
 
 const raiseHighlights = [
   'SpaceX on the open market; private names via vetted SPVs',
-  'Bank transfer or USDT — settle in as little as 48 hours',
+  'Pay with USDT — settle in as little as 48 hours',
   'Holding confirmation emailed for every order',
   'Independent broker — not affiliated with SpaceX'
 ]
@@ -78,7 +78,7 @@ const raiseHighlights = [
           <span class="eyebrow eyebrow--light">The OrbitX desk</span>
           <h2>Own SpaceX from $500.</h2>
           <p>
-            Place an order in minutes, pay by bank transfer or USDT, and we
+            Place an order in minutes, pay with USDT, and we
             secure the shares in your name. Holding confirmation by email.
           </p>
           <div class="raise__cta">
